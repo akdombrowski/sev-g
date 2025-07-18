@@ -92,9 +92,9 @@ export default function SeveranceGuardLanding() {
               You Deserve
             </h1>
             <p className="text-xl text-gray-300 mb-8 max-w-2xl mx-auto">
-              Recently laid off? Don't accept your first severance offer. Our expert team has helped
-              thousands of employees secure better packages, with an average increase of 40% over
-              initial offers.
+              Recently laid off? Don&apos;t accept your first severance offer. Our expert team has
+              helped thousands of employees secure better packages, with an average increase of 40%
+              over initial offers.
             </p>
             <div className="flex flex-col sm:flex-row gap-4 justify-center">
               <Button
@@ -138,7 +138,7 @@ export default function SeveranceGuardLanding() {
           <div className="text-center mb-16">
             <h2 className="text-3xl md:text-4xl font-bold text-white mb-4">How We Help You Win</h2>
             <p className="text-xl text-gray-300 max-w-2xl mx-auto">
-              Our comprehensive approach ensures you get every dollar you're entitled to
+              Our comprehensive approach ensures you get every dollar you&apos;re entitled to
             </p>
           </div>
 
@@ -205,7 +205,7 @@ export default function SeveranceGuardLanding() {
               Real People, Real Results
             </h2>
             <p className="text-xl text-gray-300">
-              See how we've helped others secure better severance packages
+              See how we&apos;ve helped others secure better severance packages
             </p>
           </div>
 
@@ -221,8 +221,9 @@ export default function SeveranceGuardLanding() {
                   ))}
                 </div>
                 <p className="text-gray-300 mb-4">
-                  "SeveranceGuard helped me increase my severance from 2 weeks to 6 months pay plus
-                  extended benefits. They made a stressful situation so much easier to handle."
+                  &quot;SeveranceGuard helped me increase my severance from 2 weeks to 6 months pay
+                  plus extended benefits. They made a stressful situation so much easier to
+                  handle.&quot;
                 </p>
                 <div className="flex items-center">
                   <Image
@@ -252,9 +253,9 @@ export default function SeveranceGuardLanding() {
                   ))}
                 </div>
                 <p className="text-gray-300 mb-4">
-                  "I was offered a basic package, but SeveranceGuard found issues with how my
-                  termination was handled. They negotiated a much better deal including stock
-                  vesting acceleration."
+                  &quot;I was offered a basic package, but SeveranceGuard found issues with how my
+                  termination was handled. They negotiated a much better deal stock vesting
+                  acceleration.&quot;
                 </p>
                 <div className="flex items-center">
                   <Image
@@ -284,8 +285,9 @@ export default function SeveranceGuardLanding() {
                   ))}
                 </div>
                 <p className="text-gray-300 mb-4">
-                  "The team was compassionate and professional during a difficult time. They secured
-                  me 8 months of severance plus career transition support. Highly recommend!"
+                  &quot;The team was compassionate and professional during a difficult time. They
+                  secured me 8 months of severance plus career transition support. Highly
+                  recommend!&quot;
                 </p>
                 <div className="flex items-center">
                   <Image
@@ -447,7 +449,9 @@ export default function SeveranceGuardLanding() {
       <section className="py-20 bg-gradient-to-r from-emerald-900 to-emerald-700">
         <div className="container mx-auto px-4 lg:px-8">
           <div className="text-center text-white">
-            <h2 className="text-3xl md:text-4xl font-bold mb-4">Don't Leave Money on the Table</h2>
+            <h2 className="text-3xl md:text-4xl font-bold mb-4">
+              Don&apos;t Leave Money on the Table
+            </h2>
             <p className="text-xl mb-8 opacity-90 max-w-2xl mx-auto">
               Your severance package is often negotiable. Let our experts review your case and fight
               for what you deserve. Free consultation, no upfront costs.
